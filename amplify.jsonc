@@ -1,0 +1,14 @@
+
+{
+  "name": "lkm-techservices-web-app",
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "output_directory": "dist/lkm-techservices-web-app/browser"
+  },
+  "env": {
+    "production": {},
+    "preview": {}
+  },
+  "spa_fallback": "/index.html"
+}
